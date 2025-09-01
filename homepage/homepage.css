@@ -1,0 +1,45 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+header {
+  background-color: #36d9d9;
+}
+
+.header-bg {
+  margin-top: 70px;
+}
+
+.btn-custom {
+  background-color: #2abfbf !important; /* Cambia il colore di sfondo */
+  border-color: #2abfbf !important; /* Cambia il colore del bordo */
+  color: #fff !important; /* Cambia il colore del testo */
+}
+
+.btn-custom:hover {
+  background-color: #269c9c !important; /* Cambia colore al passaggio del mouse */
+  border-color: #269c9c !important;
+}
+
+.card-container {
+  justify-content: center;
+}
+
+@media (max-width: 992px) {
+.custom-card {
+  width: 100%;
+  gap: 10px;
+}
+  .custom-row {
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .header-bg {
+    background-image: url("../homepage/assets/immagine.png");
+    background-position: right;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+}

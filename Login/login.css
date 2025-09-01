@@ -1,0 +1,15 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+
+.bottone{
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: #727273 !important;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.bottone:hover {
+    transform: scale(1.2);
+}
